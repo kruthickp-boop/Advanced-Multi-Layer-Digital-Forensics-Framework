@@ -1,0 +1,35 @@
+# Local Python environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# JavaScript dependencies
+node_modules/
+
+# Build, test, and tool caches
+build/
+dist/
+out/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+
+# Local environment and machine-specific files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Generated project outputs and private demo payloads
+deepseek_demo_*/
+confusion_matrix.png
+stego_model.pkl
+deepseek_report.txt
+secret message.txt
+secret message.zip
+*.log
